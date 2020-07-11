@@ -1,0 +1,1 @@
+[HID Usage Tables at usb.org](https://www.usb.org/document-library/hid-usage-tables-112)
